@@ -1,17 +1,17 @@
 Package: com.langye.akact
-Version: 0.3.4
+Version: 0.3.11
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
-Installed-Size: 9764
+Installed-Size: 10788
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
 Suggests: com.opa334.ccsupport, openssh-client, sshpass
 Conflicts: com.saihgupr.remotecompanion
 Replaces: com.saihgupr.remotecompanion
-Filename: debs/com.langye.akact_0.3.4_iphoneos-arm64e.deb
-Size: 2237260
-MD5sum: 84f6e919e6a429f940396e64393966fd
-SHA1: 63a084aa23a5cb419d75e12463ca93b95f7efaac
-SHA256: 7cf15dca5e1001d59319b4249bac4602605bec66540ef764b1204c6f1e745c76
+Filename: debs/com.langye.akact_0.3.11_iphoneos-arm64e.deb
+Size: 2624312
+MD5sum: 913bcad1e045a97879b6fd69af4470cd
+SHA1: a938f3cf60e0ae02ccd5f390ace192c04b1f4155
+SHA256: 9707723a1af4e86eb79e63267aff61694dc65b5ba18688c950ec15f5d9b1e573
 Section: Tweaks
 Description: Akact 手势与按键触发 功能：手势与按键触发 · 面板点选 · 动作流 · Siri 唤醒 【1. 触发】 实体按键、边缘/底部栏/状态栏/主屏幕/指示条/多指手势、摇晃、设备事件，都可以触发动作。 在系统设置里打开 Akact，新建触发器即可配置；分类栏可长按拖动换位和改名。 【2. 动作】 扫码支付、基础开关、打开 App、打开快捷方式、Crane 容器等。 基础开关（夜览、Wi-Fi、蓝牙、热点、VPN、定位、专注、手电、低电量等）点一下切换开关状态。 【3. 面板与动作流】 一个动作直接执行；两个以上默认弹底部面板点选，也可切动作流依次执行。 Siri 唤醒在主页常用入口填短语选动作，喊「嘿 Siri，短语」直接执行，动作流模式按顺序执行全部任务。备份导出/导入、恢复点和重置都在备份页。 【生效】 装完注销一次，在 设置 > Akact 使用。 基于原作者 saihgupr 的 RemoteCompanion 开源项目（MIT）汉化改造，致谢原作者。 适用于 iOS 15.0–17.3.1 隐根（RootHide）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -21,19 +21,19 @@ Name: Akact
 Sileodepiction: file:///Library/LangYeAkact/depiction.json
 
 Package: com.langye.akact
-Version: 0.3.4
+Version: 0.3.11
 Architecture: iphoneos-arm64
 Maintainer: LangYe
-Installed-Size: 16372
+Installed-Size: 17396
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
 Suggests: com.opa334.ccsupport, openssh-client, sshpass
 Conflicts: com.saihgupr.remotecompanion
 Replaces: com.saihgupr.remotecompanion
-Filename: debs/com.langye.akact_0.3.4_iphoneos-arm64.deb
-Size: 3416968
-MD5sum: 1b2d9e04be7b249fe6c45b0d9d1df58a
-SHA1: eafe25c6222e9d28099580465936aa05a2429e45
-SHA256: 5060922ff47622c8923f15e1ef3f35127b080d21629a114b82648a85a3a465ee
+Filename: debs/com.langye.akact_0.3.11_iphoneos-arm64.deb
+Size: 3811416
+MD5sum: 94b831f30c3d2c7d3681568a968b68ec
+SHA1: 517c41c311fce689c60bccaf9d23456c24069086
+SHA256: be2b82c0d2d5f3d2d1d6af0086278a9bb4d95d645176db1e6c284d9d8d821856
 Section: Tweaks
 Description: Akact 手势与按键触发 功能：手势与按键触发 · 面板点选 · 动作流 · Siri 唤醒 【1. 触发】 实体按键、边缘/底部栏/状态栏/主屏幕/指示条/多指手势、摇晃、设备事件，都可以触发动作。 在系统设置里打开 Akact，新建触发器即可配置；分类栏可长按拖动换位和改名。 【2. 动作】 扫码支付、基础开关、打开 App、打开快捷方式、Crane 容器等。 基础开关（夜览、Wi-Fi、蓝牙、热点、VPN、定位、专注、手电、低电量等）点一下切换开关状态。 【3. 面板与动作流】 一个动作直接执行；两个以上默认弹底部面板点选，也可切动作流依次执行。 Siri 唤醒在主页常用入口填短语选动作，喊「嘿 Siri，短语」直接执行，动作流模式按顺序执行全部任务。备份导出/导入、恢复点和重置都在备份页。 【生效】 装完注销一次，在 设置 > Akact 使用。 基于原作者 saihgupr 的 RemoteCompanion 开源项目（MIT）汉化改造，致谢原作者。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
