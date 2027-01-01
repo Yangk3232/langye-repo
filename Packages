@@ -1,37 +1,60 @@
-Package: com.langye.crashlog
-Version: 0.2.7
-Architecture: iphoneos-arm64
-Maintainer: LangYe
-Installed-Size: 348
-Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
-Conflicts: com.langye.ipslog
-Replaces: com.langye.ipslog
-Filename: debs/com.langye.crashlog_0.2.7_iphoneos-arm64.deb
-Size: 130276
-MD5sum: ebf732b4b2f074908b7b5789de79fe78
-SHA1: ba51beaf0b38fe83b2c553ebad9a586f02d4e65b
-SHA256: 2009a7e6cbdcaf568d56281a1910d823a298af805b391dcf05de12145d2e06b1
-Section: Tweaks
-Description: CrashLog 崩溃日志查看 功能：崩溃日志查看 · 分析结论 【查看日志】 设置里查看设备上的 .ips 崩溃日志，按进程分组、时间倒序，可搜索、左滑删除、一键清空。 【分析结论】 点开任意一条先看分析结论，再看基本信息、异常信息、崩溃线程堆栈、二进制映像和完整原文，分享只导出原始 .ips 文件，不带分析内容。 忽略开关可隐藏资源超限、系统指标、Jetsam 等类别。 【生效】 装完注销一次，在 设置 > CrashLog 使用。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
-Author: LangYe
-Depiction: file:///var/jb/Library/LangYeIPSLog/depiction.html
-Icon: file:///var/jb/Library/LangYeIPSLog/icon.png
-Name: CrashLog
-Sileodepiction: file:///var/jb/Library/LangYeIPSLog/depiction.json
-
-Package: com.langye.crashlog
-Version: 0.2.7
+Package: com.langye.akact
+Version: 0.3.4
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
-Installed-Size: 348
+Installed-Size: 9764
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
+Suggests: com.opa334.ccsupport, openssh-client, sshpass
+Conflicts: com.saihgupr.remotecompanion
+Replaces: com.saihgupr.remotecompanion
+Filename: debs/com.langye.akact_0.3.4_iphoneos-arm64e.deb
+Size: 2237260
+MD5sum: 84f6e919e6a429f940396e64393966fd
+SHA1: 63a084aa23a5cb419d75e12463ca93b95f7efaac
+SHA256: 7cf15dca5e1001d59319b4249bac4602605bec66540ef764b1204c6f1e745c76
+Section: Tweaks
+Description: Akact 手势与按键触发 功能：手势与按键触发 · 面板点选 · 动作流 · Siri 唤醒 【1. 触发】 实体按键、边缘/底部栏/状态栏/主屏幕/指示条/多指手势、摇晃、设备事件，都可以触发动作。 在系统设置里打开 Akact，新建触发器即可配置；分类栏可长按拖动换位和改名。 【2. 动作】 扫码支付、基础开关、打开 App、打开快捷方式、Crane 容器等。 基础开关（夜览、Wi-Fi、蓝牙、热点、VPN、定位、专注、手电、低电量等）点一下切换开关状态。 【3. 面板与动作流】 一个动作直接执行；两个以上默认弹底部面板点选，也可切动作流依次执行。 Siri 唤醒在主页常用入口填短语选动作，喊「嘿 Siri，短语」直接执行，动作流模式按顺序执行全部任务。备份导出/导入、恢复点和重置都在备份页。 【生效】 装完注销一次，在 设置 > Akact 使用。 基于原作者 saihgupr 的 RemoteCompanion 开源项目（MIT）汉化改造，致谢原作者。 适用于 iOS 15.0–17.3.1 隐根（RootHide）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
+Author: LangYe
+Depiction: file:///Library/LangYeAkact/depiction.html
+Icon: file:///Library/LangYeAkact/icon.png
+Name: Akact
+Sileodepiction: file:///Library/LangYeAkact/depiction.json
+
+Package: com.langye.akact
+Version: 0.3.4
+Architecture: iphoneos-arm64
+Maintainer: LangYe
+Installed-Size: 16372
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
+Suggests: com.opa334.ccsupport, openssh-client, sshpass
+Conflicts: com.saihgupr.remotecompanion
+Replaces: com.saihgupr.remotecompanion
+Filename: debs/com.langye.akact_0.3.4_iphoneos-arm64.deb
+Size: 3416968
+MD5sum: 1b2d9e04be7b249fe6c45b0d9d1df58a
+SHA1: eafe25c6222e9d28099580465936aa05a2429e45
+SHA256: 5060922ff47622c8923f15e1ef3f35127b080d21629a114b82648a85a3a465ee
+Section: Tweaks
+Description: Akact 手势与按键触发 功能：手势与按键触发 · 面板点选 · 动作流 · Siri 唤醒 【1. 触发】 实体按键、边缘/底部栏/状态栏/主屏幕/指示条/多指手势、摇晃、设备事件，都可以触发动作。 在系统设置里打开 Akact，新建触发器即可配置；分类栏可长按拖动换位和改名。 【2. 动作】 扫码支付、基础开关、打开 App、打开快捷方式、Crane 容器等。 基础开关（夜览、Wi-Fi、蓝牙、热点、VPN、定位、专注、手电、低电量等）点一下切换开关状态。 【3. 面板与动作流】 一个动作直接执行；两个以上默认弹底部面板点选，也可切动作流依次执行。 Siri 唤醒在主页常用入口填短语选动作，喊「嘿 Siri，短语」直接执行，动作流模式按顺序执行全部任务。备份导出/导入、恢复点和重置都在备份页。 【生效】 装完注销一次，在 设置 > Akact 使用。 基于原作者 saihgupr 的 RemoteCompanion 开源项目（MIT）汉化改造，致谢原作者。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
+Author: LangYe
+Depiction: file:///var/jb/Library/LangYeAkact/depiction.html
+Icon: file:///var/jb/Library/LangYeAkact/icon.png
+Name: Akact
+Sileodepiction: file:///var/jb/Library/LangYeAkact/depiction.json
+
+Package: com.langye.crashlog
+Version: 0.2.9
+Architecture: iphoneos-arm64e
+Maintainer: LangYe
+Installed-Size: 416
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
 Conflicts: com.langye.ipslog
 Replaces: com.langye.ipslog
-Filename: debs/com.langye.crashlog_0.2.7_iphoneos-arm64e.deb
-Size: 130108
-MD5sum: e3dc4e8155a8e588d6b2ae873df213e3
-SHA1: 3ef64370b192df5155b6a442b01bc0905a3b68bc
-SHA256: ed5d65f99afc0015d3fbeebda79c670a1db286727e52d612af64c1486b2ce205
+Filename: debs/com.langye.crashlog_0.2.9_iphoneos-arm64e.deb
+Size: 146388
+MD5sum: 7142b6f0de17c6f72fa94c3691b11ee0
+SHA1: e950fafb7278aa6950fc4524ee627becfe1a55e3
+SHA256: c0926932a19b17eab9ff608445267609344d41509368fa70bf20c9cb63f487a1
 Section: Tweaks
 Description: CrashLog 崩溃日志查看 功能：崩溃日志查看 · 分析结论 【查看日志】 设置里查看设备上的 .ips 崩溃日志，按进程分组、时间倒序，可搜索、左滑删除、一键清空。 【分析结论】 点开任意一条先看分析结论，再看基本信息、异常信息、崩溃线程堆栈、二进制映像和完整原文，分享只导出原始 .ips 文件，不带分析内容。 忽略开关可隐藏资源超限、系统指标、Jetsam 等类别。 【生效】 装完注销一次，在 设置 > CrashLog 使用。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -40,36 +63,38 @@ Icon: file:///Library/LangYeIPSLog/icon.png
 Name: CrashLog
 Sileodepiction: file:///Library/LangYeIPSLog/depiction.json
 
-Package: com.langye.jumppick
-Version: 0.0.19
+Package: com.langye.crashlog
+Version: 0.2.9
 Architecture: iphoneos-arm64
 Maintainer: LangYe
-Installed-Size: 464
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.langye.jumppick_0.0.19_iphoneos-arm64.deb
-Size: 79544
-MD5sum: 4dcf66817f0a58ebdd49084623bc06e7
-SHA1: 684928cf95ff6f92906b6158114134cf409e5ab6
-SHA256: 04271a08f47edd70c309b3e4679dd8fff8611d69d06319ea82ce93cce80d0f8d
+Installed-Size: 416
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
+Conflicts: com.langye.ipslog
+Replaces: com.langye.ipslog
+Filename: debs/com.langye.crashlog_0.2.9_iphoneos-arm64.deb
+Size: 146390
+MD5sum: b256adbb3537535415df5ed33e25f8cf
+SHA1: 4b5f2aa2ce6d6c68bfddfee997c6475e3db057b0
+SHA256: 6d870e4007d04dc2e8e965c7a7dd65e581b5001dece56af7a33c2665b2c9b3d2
 Section: Tweaks
-Description: JumpPick 跳转选择 功能：跳转弹窗选择 · 分身 App · Crane 容器 【怎么用】 设置里添加规则：选目标 App 和候选 App（可多个，顶部可按名称或包名搜索）。分身是另一个包名的，把分身选进候选 App 里，弹窗显示分身名，点哪个就跳哪个；同包名多容器才用 Crane 容器。 其他 App 跳转到目标时在下方弹窗点选，点取消不跳转。 【设置】 直接跳转：不弹窗，开列表首个应用。 显示原目标：弹窗首位显示目标本体。 分身 App：不用单独开关，候选里选分身即可，按分身自己的包名跳转。 Crane 容器：同包名多容器时弹窗选容器，显示容器名。 黑名单来源不拦截，手动切容器不弹窗。Sileo 等越狱应用和 deb 安装跳转永久放行，不会被拦。 弹窗方向跟随前台应用（横屏横着显示），位置靠下。 【生效】 装完注销一次，改完设置即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
+Description: CrashLog 崩溃日志查看 功能：崩溃日志查看 · 分析结论 【查看日志】 设置里查看设备上的 .ips 崩溃日志，按进程分组、时间倒序，可搜索、左滑删除、一键清空。 【分析结论】 点开任意一条先看分析结论，再看基本信息、异常信息、崩溃线程堆栈、二进制映像和完整原文，分享只导出原始 .ips 文件，不带分析内容。 忽略开关可隐藏资源超限、系统指标、Jetsam 等类别。 【生效】 装完注销一次，在 设置 > CrashLog 使用。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
-Depiction: file:///var/jb/Library/LangYeJumpPick/depiction.html
-Icon: file:///var/jb/Library/LangYeJumpPick/icon.png
-Name: JumpPick
-Sileodepiction: file:///var/jb/Library/LangYeJumpPick/depiction.json
+Depiction: file:///var/jb/Library/LangYeIPSLog/depiction.html
+Icon: file:///var/jb/Library/LangYeIPSLog/icon.png
+Name: CrashLog
+Sileodepiction: file:///var/jb/Library/LangYeIPSLog/depiction.json
 
 Package: com.langye.jumppick
-Version: 0.0.19
+Version: 0.0.20
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
-Installed-Size: 464
+Installed-Size: 516
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.langye.jumppick_0.0.19_iphoneos-arm64e.deb
-Size: 79662
-MD5sum: ee4f77628b44cf6bf0455e9438192c9c
-SHA1: a018cbe49a5b2db19fb9fa0741dc684bad8f549b
-SHA256: 43713fd2eac40f5df975b9cd35f8644a094b3ee2d7ef3b8e7f62b6ea69ca4343
+Filename: debs/com.langye.jumppick_0.0.20_iphoneos-arm64e.deb
+Size: 96358
+MD5sum: 8a0a8e7918d56273be0d943655e88fce
+SHA1: a7957c493dbac016c5ad64dd5b8abf0786b9a830
+SHA256: f01ce10bbd8a14302332e60eec76229d4fdb8463a60ba6ecd6c77dbde8679f00
 Section: Tweaks
 Description: JumpPick 跳转选择 功能：跳转弹窗选择 · 分身 App · Crane 容器 【怎么用】 设置里添加规则：选目标 App 和候选 App（可多个，顶部可按名称或包名搜索）。分身是另一个包名的，把分身选进候选 App 里，弹窗显示分身名，点哪个就跳哪个；同包名多容器才用 Crane 容器。 其他 App 跳转到目标时在下方弹窗点选，点取消不跳转。 【设置】 直接跳转：不弹窗，开列表首个应用。 显示原目标：弹窗首位显示目标本体。 分身 App：不用单独开关，候选里选分身即可，按分身自己的包名跳转。 Crane 容器：同包名多容器时弹窗选容器，显示容器名。 黑名单来源不拦截，手动切容器不弹窗。Sileo 等越狱应用和 deb 安装跳转永久放行，不会被拦。 弹窗方向跟随前台应用（横屏横着显示），位置靠下。 【生效】 装完注销一次，改完设置即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -78,40 +103,38 @@ Icon: file:///Library/LangYeJumpPick/icon.png
 Name: JumpPick
 Sileodepiction: file:///Library/LangYeJumpPick/depiction.json
 
-Package: com.langye.toolbox
-Version: 0.2.11
+Package: com.langye.jumppick
+Version: 0.0.20
 Architecture: iphoneos-arm64
 Maintainer: LangYe
-Installed-Size: 564
+Installed-Size: 516
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.langye.lstime, com.yourepo.axs.sileo
-Replaces: com.langye.lstime, com.yourepo.axs.sileo
-Filename: debs/com.langye.toolbox_0.2.11_iphoneos-arm64.deb
-Size: 104674
-MD5sum: f5a4fd8906530e79ac11b04271e74a1a
-SHA1: 4cf1c3d32173ea258cd0daaf956a3629a5ef3224
-SHA256: 92d078403f3dc52b2b102206eaf21859246f119bc4f37b2508a49d11fea19f79
+Filename: debs/com.langye.jumppick_0.0.20_iphoneos-arm64.deb
+Size: 96270
+MD5sum: 531a919f4780ee4c3f491ae82ddb5152
+SHA1: 90bd78b50a608b120f060076ff478516f100ae0c
+SHA256: 66cfb7c0bea0ac54897ab2307e2daf6ff3ea0266cf4550f2e67f458fbd1c166f
 Section: Tweaks
-Description: Toolbox 工具箱 功能：秒数显示 · 缩小横幅通知 · Sileo 长按翻译（三个功能） 【秒数显示】 锁屏大时间显示到秒，设置里打开「启用秒数」即可，可切换24/12小时制，立即生效。 「状态栏秒数」打开后主屏/锁屏左上角时间也显示到秒，默认关。 【缩小横幅】 解锁通知横幅缩小成一行（图标＋文字），不挡屏幕。 打开「启用缩小横幅」下次通知生效；「显示秒数」填几秒显示几秒，默认5秒自动弹回； 点按打开、上滑消失照常，锁屏列表不受影响。 【Sileo 长按翻译】 在 Sileo 包详情页长按介绍或更新日志，弹出系统翻译面板显示中文，中文段落自动跳过。 设置里打开「启用 Sileo 翻译」即可，改开关后重新打开 Sileo 生效。 装完注销一次，之后改开关即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
+Description: JumpPick 跳转选择 功能：跳转弹窗选择 · 分身 App · Crane 容器 【怎么用】 设置里添加规则：选目标 App 和候选 App（可多个，顶部可按名称或包名搜索）。分身是另一个包名的，把分身选进候选 App 里，弹窗显示分身名，点哪个就跳哪个；同包名多容器才用 Crane 容器。 其他 App 跳转到目标时在下方弹窗点选，点取消不跳转。 【设置】 直接跳转：不弹窗，开列表首个应用。 显示原目标：弹窗首位显示目标本体。 分身 App：不用单独开关，候选里选分身即可，按分身自己的包名跳转。 Crane 容器：同包名多容器时弹窗选容器，显示容器名。 黑名单来源不拦截，手动切容器不弹窗。Sileo 等越狱应用和 deb 安装跳转永久放行，不会被拦。 弹窗方向跟随前台应用（横屏横着显示），位置靠下。 【生效】 装完注销一次，改完设置即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
-Depiction: file:///var/jb/Library/LangYeToolbox/depiction.html
-Icon: file:///var/jb/Library/LangYeToolbox/icon.png
-Name: Toolbox
-Sileodepiction: file:///var/jb/Library/LangYeToolbox/depiction.json
+Depiction: file:///var/jb/Library/LangYeJumpPick/depiction.html
+Icon: file:///var/jb/Library/LangYeJumpPick/icon.png
+Name: JumpPick
+Sileodepiction: file:///var/jb/Library/LangYeJumpPick/depiction.json
 
 Package: com.langye.toolbox
-Version: 0.2.11
+Version: 0.2.12
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
-Installed-Size: 564
+Installed-Size: 600
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.langye.lstime, com.yourepo.axs.sileo
 Replaces: com.langye.lstime, com.yourepo.axs.sileo
-Filename: debs/com.langye.toolbox_0.2.11_iphoneos-arm64e.deb
-Size: 103432
-MD5sum: 2089f5150b071dee012395d819fd3f54
-SHA1: 3f86d9db81f29236c44e4ee568ad0e63328062f2
-SHA256: 76d067ade69748af285ff1a8dc72d861dbff5acd17d5dc82d16d3c8ec3dbbe12
+Filename: debs/com.langye.toolbox_0.2.12_iphoneos-arm64e.deb
+Size: 118732
+MD5sum: 1ca6b612137d74122959d5eba70c5983
+SHA1: 47c3eef6579e028cdd94486a234881edac3d8ffd
+SHA256: 30229a4ef690ec0f44de1cf1aa5642be21d6a565a2d45a78bdb799a3978864e1
 Section: Tweaks
 Description: Toolbox 工具箱 功能：秒数显示 · 缩小横幅通知 · Sileo 长按翻译（三个功能） 【秒数显示】 锁屏大时间显示到秒，设置里打开「启用秒数」即可，可切换24/12小时制，立即生效。 「状态栏秒数」打开后主屏/锁屏左上角时间也显示到秒，默认关。 【缩小横幅】 解锁通知横幅缩小成一行（图标＋文字），不挡屏幕。 打开「启用缩小横幅」下次通知生效；「显示秒数」填几秒显示几秒，默认5秒自动弹回； 点按打开、上滑消失照常，锁屏列表不受影响。 【Sileo 长按翻译】 在 Sileo 包详情页长按介绍或更新日志，弹出系统翻译面板显示中文，中文段落自动跳过。 设置里打开「启用 Sileo 翻译」即可，改开关后重新打开 Sileo 生效。 装完注销一次，之后改开关即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -119,4 +142,25 @@ Depiction: file:///Library/LangYeToolbox/depiction.html
 Icon: file:///Library/LangYeToolbox/icon.png
 Name: Toolbox
 Sileodepiction: file:///Library/LangYeToolbox/depiction.json
+
+Package: com.langye.toolbox
+Version: 0.2.12
+Architecture: iphoneos-arm64
+Maintainer: LangYe
+Installed-Size: 600
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.langye.lstime, com.yourepo.axs.sileo
+Replaces: com.langye.lstime, com.yourepo.axs.sileo
+Filename: debs/com.langye.toolbox_0.2.12_iphoneos-arm64.deb
+Size: 119620
+MD5sum: cbb40df6542a61924f3dcbf3b2936670
+SHA1: 76512f218d25d883e4255e4cd87e1f64240d02f1
+SHA256: a954c9c0a49532969273be76e89d1c56be1d9e568726c46b74cbcfd4ea5a4b0e
+Section: Tweaks
+Description: Toolbox 工具箱 功能：秒数显示 · 缩小横幅通知 · Sileo 长按翻译（三个功能） 【秒数显示】 锁屏大时间显示到秒，设置里打开「启用秒数」即可，可切换24/12小时制，立即生效。 「状态栏秒数」打开后主屏/锁屏左上角时间也显示到秒，默认关。 【缩小横幅】 解锁通知横幅缩小成一行（图标＋文字），不挡屏幕。 打开「启用缩小横幅」下次通知生效；「显示秒数」填几秒显示几秒，默认5秒自动弹回； 点按打开、上滑消失照常，锁屏列表不受影响。 【Sileo 长按翻译】 在 Sileo 包详情页长按介绍或更新日志，弹出系统翻译面板显示中文，中文段落自动跳过。 设置里打开「启用 Sileo 翻译」即可，改开关后重新打开 Sileo 生效。 装完注销一次，之后改开关即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
+Author: LangYe
+Depiction: file:///var/jb/Library/LangYeToolbox/depiction.html
+Icon: file:///var/jb/Library/LangYeToolbox/icon.png
+Name: Toolbox
+Sileodepiction: file:///var/jb/Library/LangYeToolbox/depiction.json
 
