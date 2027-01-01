@@ -43,18 +43,18 @@ Name: Akact
 Sileodepiction: file:///var/jb/Library/LangYeAkact/depiction.json
 
 Package: com.langye.crashlog
-Version: 0.2.9
+Version: 0.2.10
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
 Installed-Size: 416
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
 Conflicts: com.langye.ipslog
 Replaces: com.langye.ipslog
-Filename: debs/com.langye.crashlog_0.2.9_iphoneos-arm64e.deb
-Size: 146388
-MD5sum: 7142b6f0de17c6f72fa94c3691b11ee0
-SHA1: e950fafb7278aa6950fc4524ee627becfe1a55e3
-SHA256: c0926932a19b17eab9ff608445267609344d41509368fa70bf20c9cb63f487a1
+Filename: debs/com.langye.crashlog_0.2.10_iphoneos-arm64e.deb
+Size: 146690
+MD5sum: 4bfd34c30a83a958f6d4ba1765ba854c
+SHA1: 67b595466b66066a6fa6a0d1aea54ca7c6b1fdf9
+SHA256: efb8501d52d0a9fe20cf7cacf0f9c4124d7a97f05b825a28990bbb302af4d832
 Section: Tweaks
 Description: CrashLog 崩溃日志查看 功能：崩溃日志查看 · 分析结论 【查看日志】 设置里查看设备上的 .ips 崩溃日志，按进程分组、时间倒序，可搜索、左滑删除、一键清空。 【分析结论】 点开任意一条先看分析结论，再看基本信息、异常信息、崩溃线程堆栈、二进制映像和完整原文，分享只导出原始 .ips 文件，不带分析内容。 忽略开关可隐藏资源超限、系统指标、Jetsam 等类别。 【生效】 装完注销一次，在 设置 > CrashLog 使用。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -64,18 +64,18 @@ Name: CrashLog
 Sileodepiction: file:///Library/LangYeIPSLog/depiction.json
 
 Package: com.langye.crashlog
-Version: 0.2.9
+Version: 0.2.10
 Architecture: iphoneos-arm64
 Maintainer: LangYe
 Installed-Size: 416
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
 Conflicts: com.langye.ipslog
 Replaces: com.langye.ipslog
-Filename: debs/com.langye.crashlog_0.2.9_iphoneos-arm64.deb
-Size: 146390
-MD5sum: b256adbb3537535415df5ed33e25f8cf
-SHA1: 4b5f2aa2ce6d6c68bfddfee997c6475e3db057b0
-SHA256: 6d870e4007d04dc2e8e965c7a7dd65e581b5001dece56af7a33c2665b2c9b3d2
+Filename: debs/com.langye.crashlog_0.2.10_iphoneos-arm64.deb
+Size: 146728
+MD5sum: d814fa6b14bbf9351c8469e8dd541908
+SHA1: ddb8e6a28870dd70d333d67c3c2e6ba2be21cf69
+SHA256: bcb9fc8d1f8a918e9ba0b73648b33c9ca6179018889bb3827d19e327e253dfdf
 Section: Tweaks
 Description: CrashLog 崩溃日志查看 功能：崩溃日志查看 · 分析结论 【查看日志】 设置里查看设备上的 .ips 崩溃日志，按进程分组、时间倒序，可搜索、左滑删除、一键清空。 【分析结论】 点开任意一条先看分析结论，再看基本信息、异常信息、崩溃线程堆栈、二进制映像和完整原文，分享只导出原始 .ips 文件，不带分析内容。 忽略开关可隐藏资源超限、系统指标、Jetsam 等类别。 【生效】 装完注销一次，在 设置 > CrashLog 使用。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
