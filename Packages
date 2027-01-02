@@ -85,16 +85,16 @@ Name: CrashLog
 Sileodepiction: file:///var/jb/Library/LangYeIPSLog/depiction.json
 
 Package: com.langye.jumppick
-Version: 0.0.20
+Version: 0.0.21
 Architecture: iphoneos-arm64e
 Maintainer: LangYe
 Installed-Size: 516
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.langye.jumppick_0.0.20_iphoneos-arm64e.deb
-Size: 96358
-MD5sum: 8a0a8e7918d56273be0d943655e88fce
-SHA1: a7957c493dbac016c5ad64dd5b8abf0786b9a830
-SHA256: f01ce10bbd8a14302332e60eec76229d4fdb8463a60ba6ecd6c77dbde8679f00
+Filename: debs/com.langye.jumppick_0.0.21_iphoneos-arm64e.deb
+Size: 96664
+MD5sum: e81775d5230323f674e5407289f28a7b
+SHA1: 7d64afbdcc46e6ffead53e871e9ecf84274fa864
+SHA256: 9b669ab71ffc2e32ff007237c4de6ec1b8bc2ed8f7f6985bc8576b924516960c
 Section: Tweaks
 Description: JumpPick 跳转选择 功能：跳转弹窗选择 · 分身 App · Crane 容器 【怎么用】 设置里添加规则：选目标 App 和候选 App（可多个，顶部可按名称或包名搜索）。分身是另一个包名的，把分身选进候选 App 里，弹窗显示分身名，点哪个就跳哪个；同包名多容器才用 Crane 容器。 其他 App 跳转到目标时在下方弹窗点选，点取消不跳转。 【设置】 直接跳转：不弹窗，开列表首个应用。 显示原目标：弹窗首位显示目标本体。 分身 App：不用单独开关，候选里选分身即可，按分身自己的包名跳转。 Crane 容器：同包名多容器时弹窗选容器，显示容器名。 黑名单来源不拦截，手动切容器不弹窗。Sileo 等越狱应用和 deb 安装跳转永久放行，不会被拦。 弹窗方向跟随前台应用（横屏横着显示），位置靠下。 【生效】 装完注销一次，改完设置即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
@@ -104,16 +104,16 @@ Name: JumpPick
 Sileodepiction: file:///Library/LangYeJumpPick/depiction.json
 
 Package: com.langye.jumppick
-Version: 0.0.20
+Version: 0.0.21
 Architecture: iphoneos-arm64
 Maintainer: LangYe
 Installed-Size: 516
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.langye.jumppick_0.0.20_iphoneos-arm64.deb
-Size: 96270
-MD5sum: 531a919f4780ee4c3f491ae82ddb5152
-SHA1: 90bd78b50a608b120f060076ff478516f100ae0c
-SHA256: 66cfb7c0bea0ac54897ab2307e2daf6ff3ea0266cf4550f2e67f458fbd1c166f
+Filename: debs/com.langye.jumppick_0.0.21_iphoneos-arm64.deb
+Size: 96496
+MD5sum: d8c6ebbff28b7fdc38f58619db52e1de
+SHA1: b7f628197a5627a0bf4c85ea33757a14db04bb07
+SHA256: 8b6896d24c8d2857d748839d5a9fa54f505d042b49f0540f7314a8c6eb759b54
 Section: Tweaks
 Description: JumpPick 跳转选择 功能：跳转弹窗选择 · 分身 App · Crane 容器 【怎么用】 设置里添加规则：选目标 App 和候选 App（可多个，顶部可按名称或包名搜索）。分身是另一个包名的，把分身选进候选 App 里，弹窗显示分身名，点哪个就跳哪个；同包名多容器才用 Crane 容器。 其他 App 跳转到目标时在下方弹窗点选，点取消不跳转。 【设置】 直接跳转：不弹窗，开列表首个应用。 显示原目标：弹窗首位显示目标本体。 分身 App：不用单独开关，候选里选分身即可，按分身自己的包名跳转。 Crane 容器：同包名多容器时弹窗选容器，显示容器名。 黑名单来源不拦截，手动切容器不弹窗。Sileo 等越狱应用和 deb 安装跳转永久放行，不会被拦。 弹窗方向跟随前台应用（横屏横着显示），位置靠下。 【生效】 装完注销一次，改完设置即时生效。 适用于 iOS 15.0–17.3.1 隐根（RootHide）/无根（rootless）越狱；仅 iOS 16.4.1 隐根真机验证，其余未真机验证。
 Author: LangYe
